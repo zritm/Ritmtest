@@ -1,0 +1,14 @@
+{
+  "name": "ritm",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Ритм — личные цели, задачи, привычки и календарь в одном PWA",
+  "scripts": {
+    "check": "node --check js/app.js && node --check js/data-schema.js && node --check js/store.js && node --check js/logic.js && node --check js/util.js && node --check js/sync.js && node --check js/push.js && node --check js/ui.js && node --check js/settings.js && node --check js/editors.js && node --check js/calendar.js && node --check js/calendar-ics.js && node --check sw.js",
+    "test": "node --test tests/logic.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
